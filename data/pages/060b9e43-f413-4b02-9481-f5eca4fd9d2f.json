@@ -9,10 +9,158 @@
       ]
     },
     {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "AVAnnotate Fellows Workshop #1",
+          "textSize": "heading-one"
+        }
+      ]
+    },
+    {
+      "type": "horizontal-separator",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "11:00–11:10 | Welcome and introductions",
+          "textSize": "heading-four"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "Everyone shares their name, department, year, research focus, and a brief project idea"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "11:10–11:15 | Fellowship expectations",
+          "textSize": "heading-four"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "Explain the check-ins, mentors, and final projects for research and teaching fellows."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "11:15–11:25 | Introduction to AVAnnotate",
+          "textSize": "heading-four"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "Explain what it does, why it is useful, and show a few examples and available resources."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "11:25–11:40 | Set up a demo project",
+          "textSize": "heading-four"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "Walk everyone through signing in, creating a project, and importing an audio or video recording."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "11:40–11:50 | Practice annotations with Kara",
+          "textSize": "heading-four"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "Introducing the"
+        },
+        {
+          "type": "link",
+          "url": "https://www.youtube.com/watch?v=f6WAVPx-EKo",
+          "children": [
+            {
+              "text": " Old Austin video"
+            }
+          ]
+        },
+        {
+          "text": ". Participants choose about one minute to watch, then spend 5–7 minutes creating three annotations and suggesting tags."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "11:50–12:00 | Share and wrap up",
+          "textSize": "heading-four"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "\n"
+        }
+      ]
+    },
+    {
       "type": "event",
       "uuid": "c5ed1092-5101-42ec-9856-abd8f6872ac2",
       "includes": [
-        "media"
+        "media",
+        "annotations"
       ],
       "children": [
         {
@@ -33,7 +181,7 @@
   "created_by": "jackDeVry",
   "title": "Workshop #1",
   "slug": "workshop-1",
-  "updated_at": "2026-11-16T18:18:39.498Z",
+  "updated_at": "2026-12-05T18:00:17.786Z",
   "updated_by": "jackDeVry",
   "autogenerate": {
     "enabled": false,
