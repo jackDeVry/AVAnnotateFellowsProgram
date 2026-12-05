@@ -287,18 +287,11 @@
       ]
     },
     {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": "\n"
-        }
-      ]
-    },
-    {
       "type": "event",
       "uuid": "ea501a41-8965-4b20-aa6a-a0ed30014e9e",
       "includes": [
-        "media"
+        "media",
+        "annotations"
       ],
       "children": [
         {
@@ -319,7 +312,7 @@
   "created_by": "jackDeVry",
   "title": "Workshop #2",
   "slug": "workshop-2",
-  "updated_at": "2026-12-05T18:02:13.668Z",
+  "updated_at": "2026-12-05T18:07:00.123Z",
   "updated_by": "jackDeVry",
   "autogenerate": {
     "enabled": false,
