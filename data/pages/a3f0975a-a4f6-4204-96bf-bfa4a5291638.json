@@ -4,7 +4,293 @@
       "type": "paragraph",
       "children": [
         {
+          "text": "AVAnnotate Fellows Workshop #2",
+          "textSize": "heading-one"
+        }
+      ]
+    },
+    {
+      "type": "horizontal-separator",
+      "children": [
+        {
           "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "11:00–11:10 | Reconnect and share project hopes",
+          "textSize": "heading-four"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "Give everyone a brief opportunity to share:"
+        }
+      ]
+    },
+    {
+      "type": "bulleted-list",
+      "children": [
+        {
+          "type": "list-item",
+          "children": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Now that you know more about it, has anything changed within your project? "
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "list-item",
+          "children": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "What do you hope to get out of the fellowship?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "list-item",
+          "children": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "What is one question you are still working through?"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "11:10–11:18 | What makes a good AVAnnotate project?",
+          "textSize": "heading-four"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "Use one example, "
+        },
+        {
+          "type": "link",
+          "url": "https://karaculp.github.io/Memory-Education-and-Discrimination/",
+          "children": [
+            {
+              "text": "Kara’s 1st project"
+            }
+          ]
+        },
+        {
+          "text": ", to discuss what makes a project clear, useful, and manageable. We are going to give them 5-7 minutes to explore that project, and then we bring in a group discussion:"
+        }
+      ]
+    },
+    {
+      "type": "bulleted-list",
+      "children": [
+        {
+          "type": "list-item",
+          "children": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "What do you like about it? Don’t like it? "
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "list-item",
+          "children": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Is it an effective way to showcase the events?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "list-item",
+          "children": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Is it easy to navigate? "
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "11:18–11:30 | Tags as a way of thinking",
+          "textSize": "heading-four"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "Kara leads a short discussion of how tags can connect observations and reveal patterns. What might participants want to find, compare, or follow across their material?"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "Hands-on activity: ",
+          "bold": true
+        },
+        {
+          "text": "Participants propose three to five initial tags, then try applying them to two or three annotations. With a partner, discuss:"
+        }
+      ]
+    },
+    {
+      "type": "bulleted-list",
+      "children": [
+        {
+          "type": "list-item",
+          "children": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "What does each tag mean?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "list-item",
+          "children": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Would someone else understand when to use it?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "list-item",
+          "children": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "What changed once you tried it?"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "11:30–11:45 | Begin your own project",
+          "textSize": "heading-four"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        },
+        {
+          "type": "link",
+          "url": "https://docs.google.com/document/d/1mcnwKeFUYWdVoi6v7WYUpQcgyNw4uPZnb8N0HCC2Ptg/edit?usp=sharing",
+          "children": [
+            {
+              "text": "AVAnnotate Project Outline"
+            }
+          ]
+        },
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "Complete the following Outline"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "11:45–11:55 | Q&A",
+          "textSize": "heading-four"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "\n"
         }
       ]
     },
@@ -33,7 +319,7 @@
   "created_by": "jackDeVry",
   "title": "Workshop #2",
   "slug": "workshop-2",
-  "updated_at": "2026-11-16T18:18:52.370Z",
+  "updated_at": "2026-12-05T18:02:13.668Z",
   "updated_by": "jackDeVry",
   "autogenerate": {
     "enabled": false,
