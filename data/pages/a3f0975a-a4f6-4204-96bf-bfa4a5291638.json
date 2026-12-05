@@ -99,19 +99,7 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "Use one example, "
-        },
-        {
-          "type": "link",
-          "url": "https://karaculp.github.io/Memory-Education-and-Discrimination/",
-          "children": [
-            {
-              "text": "Kara’s 1st project"
-            }
-          ]
-        },
-        {
-          "text": ", to discuss what makes a project clear, useful, and manageable. We are going to give them 5-7 minutes to explore that project, and then we bring in a group discussion:"
+          "text": "Use one example, to discuss what makes a project clear, useful, and manageable. We are going to give them 5-7 minutes to explore that project, and then we bring in a group discussion:"
         }
       ]
     },
@@ -245,26 +233,6 @@
       "type": "paragraph",
       "children": [
         {
-          "text": ""
-        },
-        {
-          "type": "link",
-          "url": "https://docs.google.com/document/d/1mcnwKeFUYWdVoi6v7WYUpQcgyNw4uPZnb8N0HCC2Ptg/edit?usp=sharing",
-          "children": [
-            {
-              "text": "AVAnnotate Project Outline"
-            }
-          ]
-        },
-        {
-          "text": ""
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
           "text": "Complete the following Outline"
         }
       ]
@@ -287,19 +255,6 @@
       ]
     },
     {
-      "type": "event",
-      "uuid": "ea501a41-8965-4b20-aa6a-a0ed30014e9e",
-      "includes": [
-        "media",
-        "annotations"
-      ],
-      "children": [
-        {
-          "text": ""
-        }
-      ]
-    },
-    {
       "type": "paragraph",
       "children": [
         {
@@ -312,7 +267,7 @@
   "created_by": "jackDeVry",
   "title": "Workshop #2",
   "slug": "workshop-2",
-  "updated_at": "2026-12-05T18:07:00.123Z",
+  "updated_at": "2026-12-05T18:18:13.982Z",
   "updated_by": "jackDeVry",
   "autogenerate": {
     "enabled": false,
