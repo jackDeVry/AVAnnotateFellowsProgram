@@ -67,7 +67,7 @@
           "bold": true
         },
         {
-          "text": " Let that question guide both what you build and how you introduce it to your audience."
+          "text": " Let that question guide both what you build and how you introduce it to your audience. "
         }
       ]
     },
@@ -95,6 +95,7 @@
       "type": "paragraph",
       "children": [
         {
+          "link": "https://jackdevry.github.io/AVAnnotateFellowsProgram/pages/workshop-1/",
           "text": ""
         }
       ]
@@ -103,8 +104,11 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "",
-          "link": "https://jackdevry.github.io/AVAnnotateFellowsProgram/events/workshop-1/"
+          "text": "Workshop #2: "
+        },
+        {
+          "text": "Here",
+          "link": "https://jackdevry.github.io/AVAnnotateFellowsProgram/pages/workshop-2/"
         }
       ]
     }
@@ -112,7 +116,7 @@
   "created_at": "2026-11-16T17:58:05.782Z",
   "created_by": "jackDeVry",
   "title": "AVAnnotate Fellows Program",
-  "updated_at": "2026-12-06T21:11:53.291Z",
+  "updated_at": "2026-12-06T21:32:03.128Z",
   "updated_by": "jackDeVry",
   "autogenerate": {
     "enabled": false,
