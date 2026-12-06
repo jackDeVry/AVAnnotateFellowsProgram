@@ -12,7 +12,8 @@
       "type": "paragraph",
       "children": [
         {
-          "text": ""
+          "text": "Workshop #2",
+          "textSize": "heading-one"
         }
       ]
     },
@@ -20,7 +21,8 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "11:00–11:10 | Reconnect and share project hopes"
+          "text": "11:00–11:10 | Reconnect and share project hopes",
+          "textSize": "heading-four"
         }
       ]
     },
@@ -80,7 +82,8 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "11:10–11:18 | What makes a good AVAnnotate project?"
+          "text": "11:10–11:18 | What makes a good AVAnnotate project?",
+          "textSize": "heading-four"
         }
       ]
     },
@@ -152,7 +155,8 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "11:18–11:30 | Tags as a way of thinking"
+          "text": "11:18–11:30 | Tags as a way of thinking",
+          "textSize": "heading-four"
         }
       ]
     },
@@ -220,7 +224,8 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "11:30–11:45 | Begin your own project"
+          "text": "11:30–11:45 | Begin your own project",
+          "textSize": "heading-four"
         }
       ]
     },
@@ -236,23 +241,8 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "11:45–11:55 | Q&A"
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": "11:55–12:00 | Explain Mentorship Structure, Expected Timeline, "
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": ""
+          "text": "11:45–11:55 | Q&A",
+          "textSize": "heading-four"
         }
       ]
     },
@@ -291,7 +281,7 @@
   "created_by": "jackDeVry",
   "title": "Workshop #2",
   "slug": "workshop-2",
-  "updated_at": "2026-12-06T21:29:38.052Z",
+  "updated_at": "2026-12-06T21:32:51.074Z",
   "updated_by": "jackDeVry",
   "autogenerate": {
     "enabled": false,
