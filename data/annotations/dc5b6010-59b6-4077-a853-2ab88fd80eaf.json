@@ -1,5 +1,131 @@
 {
-  "annotations": [],
+  "annotations": [
+    {
+      "start_time": 0,
+      "end_time": 600,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Reconnect and share project hopes. Each participant shares whether anything in their project has changed now that they know more about AVAnnotate, what they hope to get out of the fellowship, and one question they are still working through."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "Discussion",
+          "category": "Workshop Structure"
+        },
+        {
+          "tag": "Project Planning",
+          "category": "Hands on Activity"
+        }
+      ],
+      "uuid": "f8fa67c5-6290-4f66-9ff5-fffe5e76d87f"
+    },
+    {
+      "start_time": 600,
+      "end_time": 1080,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "What makes a good AVAnnotate project? Participants spend 5–7 minutes exploring Kara's first project as an example, then discuss what makes a project clear, useful, and manageable: what they like and dislike about it, whether it showcases its events effectively, and whether it is easy to navigate."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "Project Examples",
+          "category": "AVAnnotate Instruction"
+        },
+        {
+          "tag": "Discussion",
+          "category": "Workshop Structure"
+        }
+      ],
+      "uuid": "5fd97a54-390c-4e7e-b2e5-61517c91bc09"
+    },
+    {
+      "start_time": 1080,
+      "end_time": 1800,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Tags as a way of thinking. Kara leads a discussion of how tags connect observations and reveal patterns, and what participants might want to find, compare, or follow across their material. Hands-on activity: participants propose three to five initial tags, apply them to two or three annotations, and discuss with a partner what each tag means, whether someone else would know when to use it, and what changed once they tried it."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "Tagging",
+          "category": "Hands on Activity"
+        },
+        {
+          "tag": "Annotation Practice",
+          "category": "Hands on Activity"
+        },
+        {
+          "tag": "Peer Feedback",
+          "category": "Hands on Activity"
+        }
+      ],
+      "uuid": "912c3dff-6e6b-4aad-8054-56af66982a52"
+    },
+    {
+      "start_time": 1800,
+      "end_time": 2700,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Begin your own project. Participants work through the project outline to start planning their own AVAnnotate project."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "Project Planning",
+          "category": "Hands on Activity"
+        },
+        {
+          "tag": "Project Setup",
+          "category": "AVAnnotate Instruction"
+        }
+      ],
+      "uuid": "446d18f0-a6d4-42cc-84fb-2db1340ed2a6"
+    },
+    {
+      "start_time": 2700,
+      "end_time": 3300,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Q&A: open questions from participants."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "Q&A",
+          "category": "Workshop Structure"
+        }
+      ],
+      "uuid": "3fc8e64f-5f71-410a-b1e8-7ed950f9e0cb"
+    }
+  ],
   "set": "Default",
   "event_id": "b6ae0957-8a63-4d59-9c5a-46a34596e7b2",
   "source_id": "7fbf19d2-7fab-4d66-9ee4-4d7f0c9cb4e6"
