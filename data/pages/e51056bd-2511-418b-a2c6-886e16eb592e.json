@@ -30,51 +30,31 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "Give everyone a brief opportunity to share:"
+          "text": "Give everyone a brief opportunity to share"
         }
       ]
     },
     {
-      "type": "bulleted-list",
+      "type": "paragraph",
       "children": [
         {
-          "type": "list-item",
-          "children": [
-            {
-              "type": "paragraph",
-              "children": [
-                {
-                  "text": "Now that you know more about it, has anything changed within your project? "
-                }
-              ]
-            }
-          ]
-        },
+          "text": "- Now that you know more about it, has anything changed within your project."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
         {
-          "type": "list-item",
-          "children": [
-            {
-              "type": "paragraph",
-              "children": [
-                {
-                  "text": "What do you hope to get out of the fellowship?"
-                }
-              ]
-            }
-          ]
-        },
+          "text": "- What do you hope to get out of the fellowship."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
         {
-          "type": "list-item",
-          "children": [
-            {
-              "type": "paragraph",
-              "children": [
-                {
-                  "text": "What is one question you are still working through?"
-                }
-              ]
-            }
-          ]
+          "text": "- What is one question you are still working through?"
         }
       ]
     },
@@ -91,63 +71,31 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "Use one example, "
-        },
-        {
-          "type": "link",
-          "url": "https://karaculp.github.io/Memory-Education-and-Discrimination/",
-          "children": [
-            {
-              "text": "Kara’s 1st project"
-            }
-          ]
-        },
-        {
-          "text": ", to discuss what makes a project clear, useful, and manageable. We are going to give them 5-7 minutes to explore that project, and then we bring in a group discussion:"
+          "text": "Use one example to discuss what makes a project clear, useful, and manageable. We are going to give them 5-7 minutes to explore that project, and then we bring in a group discussion."
         }
       ]
     },
     {
-      "type": "bulleted-list",
+      "type": "paragraph",
       "children": [
         {
-          "type": "list-item",
-          "children": [
-            {
-              "type": "paragraph",
-              "children": [
-                {
-                  "text": "What do you like about it? Don’t like it? "
-                }
-              ]
-            }
-          ]
-        },
+          "text": "- What do you like about it? Don’t like it? "
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
         {
-          "type": "list-item",
-          "children": [
-            {
-              "type": "paragraph",
-              "children": [
-                {
-                  "text": "Is it an effective way to showcase the events?"
-                }
-              ]
-            }
-          ]
-        },
+          "text": "- Is it an effective way to showcase the events?"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
         {
-          "type": "list-item",
-          "children": [
-            {
-              "type": "paragraph",
-              "children": [
-                {
-                  "text": "Is it easy to navigate? "
-                }
-              ]
-            }
-          ]
+          "text": "- Is it easy to navigate? "
         }
       ]
     },
@@ -177,46 +125,26 @@
       ]
     },
     {
-      "type": "bulleted-list",
+      "type": "paragraph",
       "children": [
         {
-          "type": "list-item",
-          "children": [
-            {
-              "type": "paragraph",
-              "children": [
-                {
-                  "text": "What does each tag mean?"
-                }
-              ]
-            }
-          ]
-        },
+          "text": "- What does each tag mean?"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
         {
-          "type": "list-item",
-          "children": [
-            {
-              "type": "paragraph",
-              "children": [
-                {
-                  "text": "Would someone else understand when to use it?"
-                }
-              ]
-            }
-          ]
-        },
+          "text": "- Would someone else understand when to use it?"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
         {
-          "type": "list-item",
-          "children": [
-            {
-              "type": "paragraph",
-              "children": [
-                {
-                  "text": "What changed once you tried it?"
-                }
-              ]
-            }
-          ]
+          "text": "- What changed once you tried it?"
         }
       ]
     },
@@ -281,7 +209,7 @@
   "created_by": "jackDeVry",
   "title": "Workshop #2",
   "slug": "workshop-2",
-  "updated_at": "2026-12-06T21:32:51.074Z",
+  "updated_at": "2026-12-07T17:46:15.238Z",
   "updated_by": "jackDeVry",
   "autogenerate": {
     "enabled": false,
