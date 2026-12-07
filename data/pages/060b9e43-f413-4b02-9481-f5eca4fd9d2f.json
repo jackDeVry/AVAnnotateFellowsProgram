@@ -20,31 +20,6 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "AVAnnotate Fellows Workshop #1",
-          "textSize": "heading-one"
-        }
-      ]
-    },
-    {
-      "type": "horizontal-separator",
-      "children": [
-        {
-          "text": ""
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": ""
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
           "text": "11:00–11:10 | Welcome and introductions",
           "textSize": "heading-four"
         }
@@ -181,7 +156,7 @@
   "created_by": "jackDeVry",
   "title": "Workshop #1",
   "slug": "workshop-1",
-  "updated_at": "2026-12-05T18:00:17.786Z",
+  "updated_at": "2026-12-07T17:36:23.545Z",
   "updated_by": "jackDeVry",
   "autogenerate": {
     "enabled": false,
