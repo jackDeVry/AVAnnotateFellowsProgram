@@ -30,19 +30,83 @@
     "authors": "Jack Riordan, Kara Culp",
     "media_player": "avannotate",
     "auto_populate_home_page": true,
-    "additional_users": [
-      {
-        "login_name": "karaculp",
-        "avatar_url": "https://avatars.githubusercontent.com/u/241790806?v=4",
-        "admin": false
-      }
-    ],
+    "additional_users": [],
     "tags": {
-      "tagGroups": [],
-      "tags": []
+      "tagGroups": [
+        {
+          "category": "Workshop Structure",
+          "color": "#ADFFD9"
+        },
+        {
+          "category": "AVAnnotate Instruction",
+          "color": "#ADFEFF"
+        },
+        {
+          "category": "Hands on Activity",
+          "color": "#99E6FF"
+        }
+      ],
+      "tags": [
+        {
+          "tag": "Introductions",
+          "category": "Workshop Structure"
+        },
+        {
+          "tag": "Fellowship Overview",
+          "category": "Workshop Structure"
+        },
+        {
+          "tag": "Discussion",
+          "category": "Workshop Structure"
+        },
+        {
+          "tag": "Wrap up",
+          "category": "Workshop Structure"
+        },
+        {
+          "tag": "Q&A",
+          "category": "Workshop Structure"
+        },
+        {
+          "tag": "AVAnnotate Overview",
+          "category": "AVAnnotate Instruction"
+        },
+        {
+          "tag": "Resources",
+          "category": "AVAnnotate Instruction"
+        },
+        {
+          "tag": "Demo",
+          "category": "AVAnnotate Instruction"
+        },
+        {
+          "tag": "Project Setup",
+          "category": "AVAnnotate Instruction"
+        },
+        {
+          "tag": "Project Examples",
+          "category": "AVAnnotate Instruction"
+        },
+        {
+          "tag": "Annotation Practice",
+          "category": "Hands on Activity"
+        },
+        {
+          "tag": "Tagging",
+          "category": "Hands on Activity"
+        },
+        {
+          "tag": "Project Planning",
+          "category": "Hands on Activity"
+        },
+        {
+          "tag": "Peer Feedback",
+          "category": "Hands on Activity"
+        }
+      ]
     },
     "created_at": "2026-11-16T17:58:05.760Z",
-    "updated_at": "2026-12-07T17:36:23.702Z",
+    "updated_at": "2026-12-07T17:36:51.165Z",
     "generate_pages_site": true
   },
   "annotations": {},
