@@ -161,7 +161,11 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "Complete the following Outline"
+          "text": "Complete the following Outline - "
+        },
+        {
+          "text": "here",
+          "link": "https://docs.google.com/document/d/1mcnwKeFUYWdVoi6v7WYUpQcgyNw4uPZnb8N0HCC2Ptg/edit?usp=sharing"
         }
       ]
     },
@@ -209,7 +213,7 @@
   "created_by": "jackDeVry",
   "title": "Workshop #2",
   "slug": "workshop-2",
-  "updated_at": "2026-12-07T17:46:15.238Z",
+  "updated_at": "2026-12-07T17:48:21.250Z",
   "updated_by": "jackDeVry",
   "autogenerate": {
     "enabled": false,
